@@ -1,5 +1,3 @@
-![Pinterest · Telegram](https://raw.githubusercontent.com/exfador/exfador/fdb1a880080dd2e3558e6246f057c2256d9ee6ba/assets/cxh-pintreest-dowloader.png)
-
 # Pinterest images in Telegram
 
 Send a link to a Pinterest pin in the bot chat. The bot looks for photos on the linked page and returns the image in Telegram.
